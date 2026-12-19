@@ -370,7 +370,7 @@ static const struct regmap_access_table veml6030_writable_table = {
 };
 
 static const struct regmap_range veml6030_volatile_ranges[] = {
-	regmap_reg_range(VEML6030_REG_ALS_DATA, VEML6030_REG_WH_DATA),
+	regmap_reg_range(VEML6030_REG_ALS_DATA, VEML6030_REG_ALS_INT),
 };
 
 static const struct regmap_access_table veml6030_volatile_table = {
