@@ -979,7 +979,7 @@ static int adxl345_set_odr(struct adxl345_state *st, enum adxl345_odr odr)
 		return ret;
 
 	/* update inactivity time by ODR */
-	return adxl345_set_inact_time(st, 0, 0);
+	return adxl345_set_default_time(st);
 }
 
 static int adxl345_find_range(struct adxl345_state *st, int val, int val2,
